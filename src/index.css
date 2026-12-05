@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Cormorant Garamond", serif;
+}
+
+:root {
+  background-color: #10121B;
+  color: #FFFFFF;
+}
+
+* {
+  border-color: #555555;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #10121B;
+  color: #FFFFFF;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Custom scrollbars matching the 3-color palette */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #10121B;
+}
+::-webkit-scrollbar-thumb {
+  background: #555555;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFFFFF;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
+}
